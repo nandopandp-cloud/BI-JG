@@ -3,4 +3,4 @@ Repositório de Landing Pages da Jovens Gênios
 
 ## Projetos
 
-- [`BIJG/`](BIJG/) — Central de Relatórios BI da Jovens Gênios
+- [`BI-JG/`](BI-JG/) — Central de Relatórios BI da Jovens Gênios
